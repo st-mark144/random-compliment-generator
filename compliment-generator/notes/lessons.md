@@ -2,7 +2,7 @@
 id: 98ukwjl4nv2f60bh42nikhd
 title: Lessons
 desc: ""
-updated: 1783004313028
+updated: 1783023234164
 created: 1783004187492
 ---
 
@@ -14,7 +14,7 @@ created: 1783004187492
 
 ## Problem: I can't get the footer to go all the way down to the webpage.
 
-## Solution: I'm trying to use flexbox in the body and set the flex to 1 in the footer, but i honestly don't know what i'm doing.
+## Solution: Use flexbox for the body and get the min-height to 100vh and then go to the footer and set the margin to margin-top: auto;. This let's the flexbox know the take the remaining space on top, pushing the footer element down.
 
 ### JS:
 
