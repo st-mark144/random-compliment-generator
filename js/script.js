@@ -13,10 +13,17 @@ const complimentsIndex = [
     "Being Smart Means Working Hard"
 ];
 
+let lastIndex = null
+
 const randomQuotes = () => {
-    const index = Math.floor(Math.random()* complimentsIndex.length)
-    
+    let index = Math.floor(Math.random()* complimentsIndex.length)
+
+    while (lastIndex === index) {
+      index = Math.floor(Math.random()* complimentsIndex.length)
+    }
+
     complimentTitle.textContent = complimentsIndex[index]
+    lastIndex = index
     console.log(index)
 };
 
