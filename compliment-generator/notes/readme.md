@@ -2,7 +2,7 @@
 id: jcs63iapa23u8ybl12e3f18
 title: Readme
 desc: ""
-updated: 1783004994185
+updated: 1783115075945
 created: 1782989566986
 ---
 
@@ -20,6 +20,31 @@ Features
 - Responsive webpage design
 
 Concepts Practiced
+
+# Planning
+
+## Problem
+
+What problem am I solving?
+
+## Information to Remember
+
+What variables will my program need?
+
+## What Changes?
+
+What changes on the webpage?
+
+## Edge Cases
+
+What unusual situations could break my code?
+
+## Algorithm
+
+1.
+2.
+3.
+4.
 
 ### JavaScript
 
